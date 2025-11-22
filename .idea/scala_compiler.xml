@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ScalaCompilerConfiguration">
+    <option name="separateProdTestSources" value="true" />
+    <profile name="sbt 1" modules="spark-jobs,spark-jobs.main,spark-jobs.test,spark-jobs_3969,spark-jobs_3969.main,spark-jobs_3969.test" />
+  </component>
+</project>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.iml" filepath="$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.main.iml" filepath="$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.spark-jobs-build.iml" filepath="$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.spark-jobs-build.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.test.iml" filepath="$PROJECT_DIR$/.idea/modules/spark-jobs/spark-jobs.test.iml" />
+    </modules>
+  </component>
+</project>

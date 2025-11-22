@@ -1,0 +1,8 @@
+[0m[[0m[31merror[0m] [0m[0m/Users/lwd011204/Desktop/spark-job/spark-jobs/src/main/scala/com/company/core/Config.scala:44:49: type mismatch;[0m
+[0m[[0m[31merror[0m] [0m[0m found   : scala.collection.immutable.Map[_1,String] where type _1 <: String[0m
+[0m[[0m[31merror[0m] [0m[0m required: Map[String,String][0m
+[0m[[0m[31merror[0m] [0m[0mNote: _1 <: String, but trait Map is invariant in type A.[0m
+[0m[[0m[31merror[0m] [0m[0mYou may wish to investigate a wildcard type such as `_ <: String`. (SLS 3.2.10)[0m
+[0m[[0m[31merror[0m] [0m[0m      Some(JobSettings(inputTable, outputTable, options))[0m
+[0m[[0m[31merror[0m] [0m[0m                                                ^[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m
